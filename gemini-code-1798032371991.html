@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>തുമരക്കാവ് ശ്രീ മഹാവിഷ്ണു ക്ഷേത്രം | തിരൂർ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Malayalam:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- QR Code Library (Used ONLY inside the hidden Admin Panel) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    :root {
+      --primary: #7A1C1C;
+      --primary-dark: #4F0E0E;
+      --gold: #D4AF37;
+      --gold-light: #F3E5AB;
+      --bg: #FFFBF2;
+      --card: #FFFFFF;
+      --text: #2B2118;
+      --muted: #6E5D4F;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Noto Sans Malayalam', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+      overflow-x: hidden;
+    }
+
+    /* Header / Hero */
+    header {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 60%, #9E2A2B 100%);
+      color: #FFF;
+      text-align: center;
+      padding: 3.5rem 1.25rem 3rem;
+      border-bottom: 5px solid var(--gold);
+      position: relative;
+    }
+
+    .om-symbol {
+      font-size: 2.6rem;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .board-badge {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.18);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 0.3rem 1rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-family: 'Noto Serif Malayalam', serif;
+      font-size: clamp(1.9rem, 5vw, 3rem);
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.35;
+      margin-bottom: 0.35rem;
+    }
+
+    header h2 {
+      font-family: 'Noto Serif Malayalam', serif;
+      font-size: clamp(1.25rem, 3.5vw, 1.9rem);
+      font-weight: 600;
+      color: var(--gold-light);
+      margin-bottom: 1rem;
+    }
+
+    .location-text {
+      font-size: 1.05rem;
+      color: #F7EFE5;
+      margin-bottom: 0.25rem;
+    }
+
+    .reg-no-header {
+      font-size: 0.9rem;
+      color: var(--gold-light);
+      opacity: 0.92;
+      letter-spacing: 0.5px;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 920px;
+      margin: -1.75rem auto 3rem;
+      padding: 0 1.2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 2rem 1.75rem;
+      box-shadow: 0 10px 30px rgba(79, 14, 14, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      margin-bottom: 1.75rem;
+    }
+
+    .section-title {
+      font-family: 'Noto Serif Malayalam', serif;
+      font-size: 1.45rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--gold-light);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .message-text {
+      font-size: 1.05rem;
+      text-align: justify;
+      color: var(--text);
+    }
+
+    .message-greeting {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1.15rem;
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .signature {
+      margin-top: 1.5rem;
+      text-align: right;
+      font-weight: 700;
+      color: var(--primary-dark);
+      line-height: 1.6;
+    }
+
+    /* Grid for Deities & Renovation Works */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+
+    .info-box {
+      background: #FFF9EE;
+      border-left: 4px solid var(--primary);
+      padding: 1rem 1.1rem;
+      border-radius: 10px;
+    }
+
+    .info-box h3 {
+      font-size: 1.05rem;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .info-box p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .works-list {
+      list-style: none;
+      margin-top: 0.5rem;
+    }
+
+    .works-list li {
+      position: relative;
+      padding-left: 1.6rem;
+      margin-bottom: 0.75rem;
+      font-size: 1rem;
+    }
+
+    .works-list li::before {
+      content: "✦";
+      color: var(--gold);
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 1.05rem;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary-dark);
+      color: #F7EFE5;
+      text-align: center;
+      padding: 1.75rem 1rem;
+      border-top: 3px solid var(--gold);
+      font-size: 0.92rem;
+    }
+
+    #secret-reg-trigger {
+      display: inline-block;
+      margin-top: 0.4rem;
+      color: var(--gold-light);
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* Hidden Admin Modal (Never shown to regular devotees) */
+    #admin-qr-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    #admin-qr-modal.active {
+      display: flex;
+    }
+
+    .modal-content {
+      background: #FFFFFF;
+      max-width: 430px;
+      width: 100%;
+      border-radius: 16px;
+      padding: 1.75rem;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 16px;
+      font-size: 1.5rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #555;
+    }
+
+    .modal-content h3 {
+      color: var(--primary);
+      margin-bottom: 0.35rem;
+      font-size: 1.25rem;
+    }
+
+    .modal-content p {
+      font-size: 0.88rem;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+
+    #qr-url-input {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      margin-bottom: 0.75rem;
+    }
+
+    #qrcode-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 1rem auto;
+      padding: 14px;
+      background: #FFF;
+      border: 2px dashed #ddd;
+      border-radius: 12px;
+      width: fit-content;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 0.6rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 0.75rem;
+    }
+
+    .btn {
+      padding: 0.65rem 1.2rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.92rem;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #FFF;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #2B2118;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 1.4rem 1.15rem;
+      }
+      .message-text {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="om-symbol">ॐ</span>
+    <span class="board-badge">മലബാർ ദേവസ്വം ബോർഡ്</span>
+    <h1>തുമരക്കാവ് ശ്രീ മഹാവിഷ്ണു ക്ഷേത്രം</h1>
+    <h2>പി.ഒ. പൂക്കയിൽ, തിരൂർ - 676107</h2>
+    <p class="location-text">മലപ്പുറം ജില്ല, തിരൂർ താലൂക്ക്</p>
+    <p class="reg-no-header">REG.No: A5/336/17/AMB</p>
+  </header>
+
+  <main>
+    <!-- Main Appeal Card -->
+    <section class="card">
+      <h2 class="section-title">ക്ഷേത്ര ചരിത്രവും അഭ്യർത്ഥനയും</h2>
+      <span class="message-greeting">പ്രിയ ഭക്തരെ,</span>
+      <p class="message-text">
+        മലപ്പുറം ജില്ല തിരൂർ താലൂക്ക് പൂക്കയിൽ എന്ന സ്ഥലത്ത് അതിപുരാതനമായ തുമരക്കാവ് ശ്രീ മഹാവിഷ്ണു ക്ഷേത്രം സ്ഥിതി ചെയ്യുന്നു. ഇവിടെ വിഷ്ണു ഭഗവാന്റെ കൂടെ ഉപദേവതമാരായി ഗണപതിയും ശാസ്താവും നിറ ചൈതന്യത്തോടെ കുടികൊള്ളുന്നു. കൂടാതെ പ്രത്യേക മതിൽക്കെട്ടിനകത്തുള്ള ശ്രീകോവിലിൽ ഉഗ്ര തേജസ്സിയായ വേട്ടേക്കരനും കുടികൊള്ളുന്നു. ടിപ്പുവിന്റെ പടയോട്ടക്കാലത്ത് തകർക്കപ്പെട്ട വിഷ്ണു ഭഗവാന്റെ വിഗ്രഹം 2017ൽ പുനർ നിർമ്മിക്കുകയും മറ്റു പുനരുദ്ധാരണ പ്രവൃത്തികൾ നടത്തി പുനപ്രതിഷ്ഠയും നടത്തി.
+      </p>
+      <p class="message-text" style="margin-top: 1rem;">
+        ഈ സമയത്ത് പൂർത്തീകരിക്കാൻ സാധിക്കാതെ വന്ന കുറെ പ്രവൃത്തികൾ അതായത് വിഷ്ണുക്ഷേത്ര ചുറ്റമ്പലം പൂർത്തിയാക്കൽ, വടക്ക് പടിഞ്ഞാറ് തെക്ക് വാതിൽ മാടങ്ങൾ സ്ഥാപിക്കൽ, വേട്ടേക്കരൻ ക്ഷേത്ര പാട്ടുപുര നിർമ്മാണം, വേട്ടേക്കരന് പാട്ടുരങ്ങ് നിർമ്മാണം എന്നിവ ചെയ്തുതീർക്കാതെ കിടന്നാൽ ഈ നാട്ടിൽ ദോഷങ്ങൾ വന്നുഭവിക്കാം എന്ന് ദേവജ്ഞന്മാരുടെ അഭിപ്രായവും കണക്കിലെടുത്ത് ഈ ജോലികൾ എത്രയും പെട്ടെന്ന് ചെയ്തുതീർക്കുവാൻ നിയോഗിക്കപ്പെട്ട ശ്രീ മഹാവിഷ്ണുക്ഷേത്ര പുനരുദ്ധാരണ കമ്മിറ്റിക്ക് എല്ലാവിധ സഹായസഹകരണവും ചെയ്തുതരണമെന്ന് എല്ലാവരോടും അഭ്യർത്ഥിക്കുന്നു.
+      </p>
+      <div class="signature">
+        എന്ന്,<br>
+        തുമരക്കാവ് ശ്രീ മഹാവിഷ്ണുക്ഷേത്ര<br>
+        പുനരുദ്ധാരണ കമ്മിറ്റി
+      </div>
+    </section>
+
+    <!-- Deities Card -->
+    <section class="card">
+      <h2 class="section-title">പ്രതിഷ്ഠകളും ഉപദേവതമാരും</h2>
+      <div class="grid">
+        <div class="info-box">
+          <h3>ശ്രീ മഹാവിഷ്ണു</h3>
+          <p>പ്രധാന പ്രതിഷ്ഠ (2017-ൽ പുനർനിർമ്മാണവും പുനഃപ്രതിഷ്ഠയും നടന്നു)</p>
+        </div>
+        <div class="info-box">
+          <h3>ഗണപതി & ശാസ്താവ്</h3>
+          <p>നിറചൈതന്യത്തോടെ കുടികൊള്ളുന്ന ഉപദേവതമാർ</p>
+        </div>
+        <div class="info-box">
+          <h3>ശ്രീ വേട്ടേക്കരൻ</h3>
+          <p>പ്രത്യേക മതിൽക്കെട്ടിനകത്തുള്ള ശ്രീകോവിലിലെ ഉഗ്ര തേജസ്സിയായ പ്രതിഷ്ഠ</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Renovation Works Card -->
+    <section class="card">
+      <h2 class="section-title">പൂർത്തീകരിക്കാനുള്ള പുനരുദ്ധാരണ പ്രവൃത്തികൾ</h2>
+      <ul class="works-list">
+        <li>വിഷ്ണുക്ഷേത്ര ചുറ്റമ്പലം പൂർത്തിയാക്കൽ</li>
+        <li>വടക്ക്, പടിഞ്ഞാറ്, തെക്ക് വാതിൽ മാടങ്ങൾ സ്ഥാപിക്കൽ</li>
+        <li>വേട്ടേക്കരൻ ക്ഷേത്ര പാട്ടുപുര നിർമ്മാണം</li>
+        <li>വേട്ടേക്കരന് പാട്ടുരങ്ങ് നിർമ്മാണം</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>തുമരക്കാവ് ശ്രീ മഹാവിഷ്ണു ക്ഷേത്രം, പി.ഒ. പൂക്കയിൽ, തിരൂർ - 676107</p>
+    <p>മലബാർ ദേവസ്വം ബോർഡ്</p>
+    <span id="secret-reg-trigger" title="Temple Registration Number">REG.No: A5/336/17/AMB</span>
+  </footer>
+
+  <!-- HIDDEN ADMIN-ONLY QR CODE GENERATOR MODAL -->
+  <div id="admin-qr-modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="close-admin-modal" aria-label="Close">&times;</button>
+      <h3>Admin Only: Website QR Code</h3>
+      <p>Devotees cannot see this panel. Generate and download the scannable PNG QR code for your live website link.</p>
+      <input type="url" id="qr-url-input" placeholder="https://yourusername.github.io/thumarakkavu-temple/" />
+      <div id="qrcode-container"></div>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="generate-qr-btn">Update QR</button>
+        <button class="btn btn-gold" id="download-qr-btn">Download PNG</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const modal = document.getElementById('admin-qr-modal');
+      const closeBtn = document.getElementById('close-admin-modal');
+      const urlInput = document.getElementById('qr-url-input');
+      const qrContainer = document.getElementById('qrcode-container');
+      const genBtn = document.getElementById('generate-qr-btn');
+      const dlBtn = document.getElementById('download-qr-btn');
+      const regTrigger = document.getElementById('secret-reg-trigger');
+
+      let tapCount = 0;
+      let tapTimer = null;
+
+      function getCleanLiveUrl() {
+        const u = new URL(window.location.href);
+        u.searchParams.delete('admin');
+        return u.toString();
+      }
+
+      function renderQR(text) {
+        qrContainer.innerHTML = '';
+        if (!text || text.startsWith('file:')) {
+          qrContainer.innerHTML = '<small style="color:#b00;">Please enter your live https:// URL above</small>';
+          return;
+        }
+        new QRCode(qrContainer, {
+          text: text,
+          width: 240,
+          height: 240,
+          colorDark: '#000000',
+          colorLight: '#FFFFFF',
+          correctLevel: QRCode.CorrectLevel.H
+        });
+      }
+
+      function openAdminModal() {
+        if (!urlInput.value) {
+          const cleanUrl = getCleanLiveUrl();
+          urlInput.value = cleanUrl.startsWith('http') ? cleanUrl : '';
+        }
+        modal.classList.add('active');
+        modal.setAttribute('aria-hidden', 'false');
+        renderQR(urlInput.value.trim());
+      }
+
+      function closeAdminModal() {
+        modal.classList.remove('active');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+
+      // Open via ?admin=true in URL
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('admin') === 'true') {
+        openAdminModal();
+      }
+
+      // Open via Ctrl + Shift + A
+      document.addEventListener('keydown', function (e) {
+        if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'a') {
+          e.preventDefault();
+          openAdminModal();
+        }
+      });
+
+      // Open via tapping REG.No in footer 5 times
+      regTrigger.addEventListener('click', function () {
+        tapCount++;
+        clearTimeout(tapTimer);
+        if (tapCount >= 5) {
+          tapCount = 0;
+          openAdminModal();
+        } else {
+          tapTimer = setTimeout(() => { tapCount = 0; }, 1500);
+        }
+      });
+
+      closeBtn.addEventListener('click', closeAdminModal);
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeAdminModal();
+      });
+
+      genBtn.addEventListener('click', function () {
+        renderQR(urlInput.value.trim());
+      });
+
+      dlBtn.addEventListener('click', function () {
+        const canvas = qrContainer.querySelector('canvas');
+        const img = qrContainer.querySelector('img');
+        let dataUrl = '';
+
+        if (canvas) {
+          dataUrl = canvas.toDataURL('image/png');
+        } else if (img && img.src) {
+          dataUrl = img.src;
+        } else {
+          alert('Please enter your live https:// website URL and click Update QR first.');
+          return;
+        }
+
+        const link = document.createElement('a');
+        link.href = dataUrl;
+        link.download = 'thumarakkavu-temple-qr.png';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      });
+    })();
+  </script>
+</body>
+</html>
